@@ -1,0 +1,13 @@
+# Create a REST API with FastAPI
+# Run a development web server with Uvicorn
+# Model an SQLite database
+# Investigate the auto-generated API documentation
+# Interact with the database with CRUD actions
+# Refactoring your code
+
+PS> python -m venv venv
+PS> .\venv\Scripts\activate
+(venv) PS> python -m pip --version
+pip 21.2.3 from ...\lib\site-packages\pip (python 3.10)
+
+(venv) $ python -m pip install fastapi==0.75.0 uvicorn==0.17.6
