@@ -11,3 +11,12 @@ PS> .\venv\Scripts\activate
 pip 21.2.3 from ...\lib\site-packages\pip (python 3.10)
 
 (venv) $ python -m pip install fastapi==0.75.0 uvicorn==0.17.6
+
+Uvicorn is a web server implementation for Python that provides an 
+Asynchronous Server Gateway Interface (ASGI).
+Web Server Gateway Interfaces (WSGI) specify how your web server 
+communicates with your web application.
+
+env_name	ENV_NAME	Name of the current environment
+base_url	BASE_URL	Domain of the app
+db_url	    DB_URL	    Address of the database
