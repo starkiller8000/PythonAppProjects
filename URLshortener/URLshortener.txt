@@ -3,7 +3,7 @@
 # Model an SQLite database
 # Investigate the auto-generated API documentation
 # Interact with the database with CRUD actions
-# Refactoring your code
+# Refactoring the code
 
 PS> python -m venv venv
 PS> .\venv\Scripts\activate
@@ -14,9 +14,16 @@ pip 21.2.3 from ...\lib\site-packages\pip (python 3.10)
 
 Uvicorn is a web server implementation for Python that provides an 
 Asynchronous Server Gateway Interface (ASGI).
-Web Server Gateway Interfaces (WSGI) specify how your web server 
+Web Server Gateway Interfaces (WSGI) specify how the web server 
 communicates with your web application.
 
 env_name	ENV_NAME	Name of the current environment
 base_url	BASE_URL	Domain of the app
-db_url	    DB_URL	    Address of the database
+db_url	    DB_URL	Address of the database
+
+Tools used:
+fastapi==0.75.0 
+uvicorn==0.17.6
+sqlalchemy==1.4.32
+dotenv==0.19.2
+validators==0.18.2
