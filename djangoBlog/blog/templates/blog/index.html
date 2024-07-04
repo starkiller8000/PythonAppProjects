@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block page_title %}
+    <h2>Blog Posts</h2>
+{% endblock page_title %}
+
+{% block page_content %}
+    {% block posts %}
+        {% for post in posts %}
+            <h3><a href="{% url 'blog_detail' post.pk %}">{{ post.title }}</a></h3> 
+             <!-- wrap a post’s title in a hyperlink that points to the URL named blog_detail -->
+            <small>
+                {{ post.created_on.date }} | Categories:
+                {% for category in post.categories.all %}
+                    <a href="{% url 'blog_category' category.name %}">
+                        {{ category.name }}
+                    </a>
+                {% endfor %}
+                <!-- loop over all the categories assigned to the post. -->
+            </small>
+            <p>{{ post.body | slice:":400" }}...</p>
+            <!-- use the template filter slice to cut off the post body at four hundred characters so that the blog index is more readable -->
+        {% endfor %}
+    {% endblock posts %}
+{% endblock page_content %}
+
+<!-- % block %template tags: define content blocks that you can use or override in child templates -->
